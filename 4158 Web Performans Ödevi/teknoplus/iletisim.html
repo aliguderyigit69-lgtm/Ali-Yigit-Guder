@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeknoPlus | İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">TeknoPlus</div>
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="urunler.html">Ürünler</a>
+        <a href="iletisim.html">İletişim</a>
+    </nav>
+</header>
+
+<main>
+    <h1>İletişim ve Sipariş</h1>
+    <p>Ürün siparişi vermek için aşağıdaki formu doldurabilirsiniz.</p>
+
+    <form>
+        <div class="form-row">
+            <label for="adsoyad">Ad Soyad</label>
+            <input type="text" id="adsoyad" name="adsoyad" required>
+        </div>
+
+        <div class="form-row">
+            <label for="email">E-posta</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-row">
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="telefon" required>
+        </div>
+
+        <div class="form-row">
+            <label for="urun">Sipariş Edilecek Ürün</label>
+            <select id="urun" name="urun" required>
+                <option value="">Ürün seçiniz</option>
+                <option>Telefon Kılıfı</option>
+                <option>Şarj Adaptörü</option>
+                <option>Kablosuz Kulaklık</option>
+                <option>Powerbank</option>
+                <option>Ekran Koruyucu</option>
+                <option>Telefon Tutucu</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label for="adet">Adet</label>
+            <input type="number" id="adet" name="adet" min="1" value="1" required>
+        </div>
+
+        <div class="form-row inline">
+            <strong>Teslimat Türü</strong>
+            <br>
+
+            <input type="radio" id="magaza" name="teslimat" value="Magazadan teslim" required>
+            <label for="magaza">Mağazadan teslim</label>
+
+            <input type="radio" id="kargo" name="teslimat" value="Kargo">
+            <label for="kargo">Kargo</label>
+        </div>
+
+        <div class="form-row">
+            <label for="tarih">İstenen Teslim Tarihi</label>
+            <input type="date" id="tarih" name="tarih">
+        </div>
+
+        <div class="form-row">
+            <label for="not">Sipariş Notu</label>
+            <textarea id="not" name="not" rows="4" placeholder="Eklemek istediğiniz not..."></textarea>
+        </div>
+
+        <div class="form-row inline">
+            <input type="checkbox" id="onay" name="onay" required>
+            <label for="onay">Bilgilerimin doğru olduğunu onaylıyorum.</label>
+        </div>
+
+        <button class="button" type="submit">Sipariş Gönder</button>
+    </form>
+
+    <h2>Konum</h2>
+    <p>Mağazamızın harita görünümü:</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Istanbul&output=embed"
+        title="İstanbul haritası"
+        loading="lazy">
+    </iframe>
+</main>
+
+<footer>
+    Hazırlayan: Ali Yiğit Güder
+</footer>
+
+</body>
+</html>
